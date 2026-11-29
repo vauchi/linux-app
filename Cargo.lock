@@ -1495,6 +1495,15 @@ checksum = "8a9ee70c43aaf417c914396645a0fa852624801b24ebb7ae78fe8272889ac888"
 
 [[package]]
 name = "hashbrown"
+version = "0.16.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "841d1cc9bed7f9236f321df977030373f4a4163ae1a7dbfe1a51a2c1a51d9100"
+dependencies = [
+ "foldhash",
+]
+
+[[package]]
+name = "hashbrown"
 version = "0.17.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "ed5909b6e89a2db4456e54cd5f673791d7eca6732202bbf2a9cc504fe2f9b84a"
@@ -3904,8 +3913,8 @@ dependencies = [
 
 [[package]]
 name = "vauchi-app"
-version = "0.111.0"
-source = "git+https://gitlab.com/vauchi/core.git?tag=v0.111.0#e759c90626196778bddf492cb95909f0647592cb"
+version = "0.112.0"
+source = "git+https://gitlab.com/vauchi/core.git?tag=v0.112.0#d00f35e418567fa02ecce46739024602bcab80b8"
 dependencies = [
  "base64 0.22.1",
  "flate2",
@@ -3928,7 +3937,7 @@ version = "0.4.0"
 source = "git+https://gitlab.com/vauchi/cli-display.git?tag=v0.1.9#4d8e99cc7ce0724f612667d7d8b1883f0e85f0cc"
 dependencies = [
  "console",
- "vauchi-contract",
+ "vauchi-contract 0.102.0",
 ]
 
 [[package]]
@@ -3943,9 +3952,20 @@ dependencies = [
 ]
 
 [[package]]
+name = "vauchi-contract"
+version = "0.103.0"
+source = "git+https://gitlab.com/vauchi/contract.git?tag=v0.103.0#a59b922fe636acda6795fa97f3b777fcbbfd20a6"
+dependencies = [
+ "serde",
+ "serde_json",
+ "thiserror",
+ "zeroize",
+]
+
+[[package]]
 name = "vauchi-core"
-version = "0.111.0"
-source = "git+https://gitlab.com/vauchi/core.git?tag=v0.111.0#e759c90626196778bddf492cb95909f0647592cb"
+version = "0.112.0"
+source = "git+https://gitlab.com/vauchi/core.git?tag=v0.112.0#d00f35e418567fa02ecce46739024602bcab80b8"
 dependencies = [
  "argon2",
  "base64 0.22.1",
@@ -3980,11 +4000,12 @@ dependencies = [
  "ureq",
  "url",
  "uuid",
- "vauchi-contract",
+ "vauchi-contract 0.103.0",
  "vauchi-protocol",
  "webpki-roots",
  "winapi-util",
  "x25519-dalek",
+ "zenwebp",
  "zeroize",
 ]
 
@@ -3999,7 +4020,7 @@ dependencies = [
  "pipewire",
  "qrcode",
  "serde_json",
- "vauchi-contract",
+ "vauchi-contract 0.102.0",
  "yeslogic-fontconfig-sys",
 ]
 
@@ -4020,7 +4041,7 @@ dependencies = [
  "tempfile",
  "vauchi-app",
  "vauchi-cli-display",
- "vauchi-contract",
+ "vauchi-contract 0.103.0",
  "vauchi-core",
  "vauchi-gtk",
  "vauchi-linux-hw",
@@ -4048,14 +4069,14 @@ dependencies = [
  "thiserror",
  "tokio",
  "uuid",
- "vauchi-contract",
+ "vauchi-contract 0.102.0",
  "zbus",
 ]
 
 [[package]]
 name = "vauchi-protocol"
-version = "0.111.0"
-source = "git+https://gitlab.com/vauchi/core.git?tag=v0.111.0#e759c90626196778bddf492cb95909f0647592cb"
+version = "0.112.0"
+source = "git+https://gitlab.com/vauchi/core.git?tag=v0.112.0#d00f35e418567fa02ecce46739024602bcab80b8"
 dependencies = [
  "serde",
  "serde_json",
@@ -4073,7 +4094,7 @@ dependencies = [
  "ratatui-widgets",
  "serde",
  "serde_json",
- "vauchi-contract",
+ "vauchi-contract 0.102.0",
 ]
 
 [[package]]
@@ -4161,6 +4182,12 @@ checksum = "f5f280bbb2b287bc8e7de7e3852945a0ff50d1bbcb5ed42b6c7a568c546df171"
 dependencies = [
  "rustls-pki-types",
 ]
+
+[[package]]
+name = "whereat"
+version = "0.1.5"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "ab90f361db038ba3135da12c938c328fb43a012992101879e3d6ebccb4d7eba8"
 
 [[package]]
 name = "which"
@@ -4554,6 +4581,18 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "939f186d9ecebe044315a5cb6d6f78568bbc21152adc954d5a0c2f58bdbc9920"
 dependencies = [
  "serde",
+]
+
+[[package]]
+name = "zenwebp"
+version = "0.2.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "bd4e552d8a229e882e8899e406df54a3c8218e2fa5c5356fb9ccd16b02893ad5"
+dependencies = [
+ "byteorder-lite",
+ "hashbrown 0.16.1",
+ "thiserror",
+ "whereat",
 ]
 
 [[package]]
