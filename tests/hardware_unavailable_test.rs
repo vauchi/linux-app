@@ -71,12 +71,14 @@ fn unsupported_start_and_io_report_their_transport() {
             Command::BleStartAdvertising {
                 service_uuid: "service".into(),
                 payload: vec![1],
+                prepared: None,
             },
             "BLE",
         ),
         (
             Command::BleConnect {
                 device_id: "peer".into(),
+                prepared: None,
             },
             "BLE",
         ),
@@ -156,6 +158,7 @@ fn unavailable_reports_are_deduplicated_only_within_each_batch() {
         },
         Command::BleConnect {
             device_id: "peer".into(),
+            prepared: None,
         },
         Command::NfcActivate {
             payload: vec![1],

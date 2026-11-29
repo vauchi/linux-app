@@ -3520,7 +3520,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "32497e9a4c7b38532efcdebeef879707aa9f794296a4f0244f6f69e9bc8574bd"
 dependencies = [
  "fastrand",
- "getrandom 0.3.4",
+ "getrandom 0.4.3",
  "once_cell",
  "rustix 1.1.6",
  "windows-sys 0.61.2",
@@ -4011,8 +4011,8 @@ dependencies = [
 
 [[package]]
 name = "vauchi-gtk"
-version = "0.17.0"
-source = "git+https://gitlab.com/vauchi/gtk-display.git?tag=v0.17.0#9dd59db543e919ab5bb2b546fd40dd50fcc6a29c"
+version = "0.18.0"
+source = "git+https://gitlab.com/vauchi/gtk-display.git?tag=v0.18.0#c9a99849b4e33d6b86f6e169520c83362ba27aeb"
 dependencies = [
  "glib-build-tools",
  "gtk4",
@@ -4020,7 +4020,7 @@ dependencies = [
  "pipewire",
  "qrcode",
  "serde_json",
- "vauchi-contract 0.102.0",
+ "vauchi-contract 0.103.0",
  "yeslogic-fontconfig-sys",
 ]
 
@@ -4050,8 +4050,8 @@ dependencies = [
 
 [[package]]
 name = "vauchi-linux-hw"
-version = "0.106.0"
-source = "git+https://gitlab.com/vauchi/linux-hw.git?tag=v0.106.0#a3d6596587c0304be521211c4f433fe164050ad8"
+version = "0.107.0"
+source = "git+https://gitlab.com/vauchi/linux-hw.git?tag=v0.107.0#9699049d7cb1d71b630642177c95b71a4e8ed761"
 dependencies = [
  "alsa",
  "futures-util",
@@ -4069,7 +4069,7 @@ dependencies = [
  "thiserror",
  "tokio",
  "uuid",
- "vauchi-contract 0.102.0",
+ "vauchi-contract 0.103.0",
  "zbus",
 ]
 
@@ -4085,8 +4085,8 @@ dependencies = [
 
 [[package]]
 name = "vauchi-tui-display"
-version = "0.7.0"
-source = "git+https://gitlab.com/vauchi/tui-display.git?tag=v0.7.0#ce6669cabb9b8240c52b2236817824134143e17d"
+version = "0.8.0"
+source = "git+https://gitlab.com/vauchi/tui-display.git?tag=v0.8.0#aceccc3281932f500e2bf07af5f96cdaa69d6927"
 dependencies = [
  "anyhow",
  "crossterm",
@@ -4094,7 +4094,7 @@ dependencies = [
  "ratatui-widgets",
  "serde",
  "serde_json",
- "vauchi-contract 0.102.0",
+ "vauchi-contract 0.103.0",
 ]
 
 [[package]]
