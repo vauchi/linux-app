@@ -624,6 +624,11 @@ version = "0.14.5"
 criteria = "safe-to-deploy"
 
 [[exemptions.hashbrown]]
+version = "0.16.1"
+criteria = "safe-to-deploy"
+notes = "Unaudited dependency added for private#806 avatar encoding."
+
+[[exemptions.hashbrown]]
 version = "0.17.1"
 criteria = "safe-to-deploy"
 
@@ -1643,6 +1648,11 @@ criteria = "safe-to-deploy"
 version = "1.0.11"
 criteria = "safe-to-deploy"
 
+[[exemptions.whereat]]
+version = "0.1.5"
+criteria = "safe-to-deploy"
+notes = "Unaudited dependency added for private#806 avatar encoding."
+
 [[exemptions.which]]
 version = "4.4.2"
 criteria = "safe-to-deploy"
@@ -1814,6 +1824,11 @@ criteria = "safe-to-deploy"
 [[exemptions.zcheapstr]]
 version = "1.2.0"
 criteria = "safe-to-deploy"
+
+[[exemptions.zenwebp]]
+version = "0.2.1"
+criteria = "safe-to-deploy"
+notes = "Unaudited pure Rust lossy encoder; private#806."
 
 [[exemptions.zerocopy]]
 version = "0.8.63"
