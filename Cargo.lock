@@ -1308,7 +1308,7 @@ dependencies = [
  "gobject-sys",
  "libc",
  "system-deps",
- "windows-sys 0.59.0",
+ "windows-sys 0.52.0",
 ]
 
 [[package]]
@@ -3034,7 +3034,7 @@ dependencies = [
  "errno",
  "libc",
  "linux-raw-sys 0.4.15",
- "windows-sys 0.59.0",
+ "windows-sys 0.52.0",
 ]
 
 [[package]]
@@ -3933,22 +3933,11 @@ dependencies = [
 
 [[package]]
 name = "vauchi-cli-display"
-version = "0.4.0"
-source = "git+https://gitlab.com/vauchi/cli-display.git?tag=v0.1.9#4d8e99cc7ce0724f612667d7d8b1883f0e85f0cc"
+version = "0.5.0"
+source = "git+https://gitlab.com/vauchi/cli-display.git?tag=v0.1.10#94314d1be4cac7fd1579313d5cd8533e022bc303"
 dependencies = [
  "console",
- "vauchi-contract 0.102.0",
-]
-
-[[package]]
-name = "vauchi-contract"
-version = "0.102.0"
-source = "git+https://gitlab.com/vauchi/contract.git?tag=v0.102.0#dd4bb9199067ad9a971be47a1551ea18172cca63"
-dependencies = [
- "serde",
- "serde_json",
- "thiserror",
- "zeroize",
+ "vauchi-contract",
 ]
 
 [[package]]
@@ -4000,7 +3989,7 @@ dependencies = [
  "ureq",
  "url",
  "uuid",
- "vauchi-contract 0.103.0",
+ "vauchi-contract",
  "vauchi-protocol",
  "webpki-roots",
  "winapi-util",
@@ -4020,7 +4009,7 @@ dependencies = [
  "pipewire",
  "qrcode",
  "serde_json",
- "vauchi-contract 0.103.0",
+ "vauchi-contract",
  "yeslogic-fontconfig-sys",
 ]
 
@@ -4041,7 +4030,7 @@ dependencies = [
  "tempfile",
  "vauchi-app",
  "vauchi-cli-display",
- "vauchi-contract 0.103.0",
+ "vauchi-contract",
  "vauchi-core",
  "vauchi-gtk",
  "vauchi-linux-hw",
@@ -4069,7 +4058,7 @@ dependencies = [
  "thiserror",
  "tokio",
  "uuid",
- "vauchi-contract 0.103.0",
+ "vauchi-contract",
  "zbus",
 ]
 
@@ -4094,7 +4083,7 @@ dependencies = [
  "ratatui-widgets",
  "serde",
  "serde_json",
- "vauchi-contract 0.103.0",
+ "vauchi-contract",
 ]
 
 [[package]]
