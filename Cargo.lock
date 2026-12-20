@@ -4369,7 +4369,7 @@ dependencies = [
 [[package]]
 name = "vauchi-gtk"
 version = "0.19.0"
-source = "git+https://gitlab.com/vauchi/gtk-display.git?rev=a6b22b24a5bd49382ec4b41371d62d8cd8885074#a6b22b24a5bd49382ec4b41371d62d8cd8885074"
+source = "git+https://gitlab.com/vauchi/gtk-display.git?tag=v0.19.0#a6b22b24a5bd49382ec4b41371d62d8cd8885074"
 dependencies = [
  "glib-build-tools",
  "gtk4",
@@ -4408,7 +4408,7 @@ dependencies = [
 [[package]]
 name = "vauchi-linux-hw"
 version = "0.108.0"
-source = "git+https://gitlab.com/vauchi/linux-hw.git?rev=ce4be9b5ff08224daa9dbf97d7f1d9cd0e84db9e#ce4be9b5ff08224daa9dbf97d7f1d9cd0e84db9e"
+source = "git+https://gitlab.com/vauchi/linux-hw.git?tag=v0.108.0#ce4be9b5ff08224daa9dbf97d7f1d9cd0e84db9e"
 dependencies = [
  "alsa",
  "futures-util",
@@ -4443,7 +4443,7 @@ dependencies = [
 [[package]]
 name = "vauchi-tui-display"
 version = "0.9.0"
-source = "git+https://gitlab.com/vauchi/tui-display.git?rev=8bff57aad3a6f536e4a990082c5b29af174a7b54#8bff57aad3a6f536e4a990082c5b29af174a7b54"
+source = "git+https://gitlab.com/vauchi/tui-display.git?tag=v0.9.0#8bff57aad3a6f536e4a990082c5b29af174a7b54"
 dependencies = [
  "anyhow",
  "crossterm",
