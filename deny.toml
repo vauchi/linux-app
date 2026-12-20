@@ -41,17 +41,6 @@ reason = """\
   and vauchi-linux-hw, next to chrono; the QR-only decode path never calls \
   it"""
 
-[[advisories.ignore]]
-id = "RUSTSEC-2026-0620"
-reason = """\
-  issue=vauchi/private#1428; owner=maintainer; class=vulnerability; \
-  introduced=2026-11-29; review-by=2026-12-29; exit=the lockfile holds \
-  curve25519-dalek 5.1 or later (ed25519-dalek 3, x25519-dalek 3, ohttp \
-  0.8, the spake2 fork); curve25519-dalek 4.1.3, through vauchi-core \
-  v0.112.0, compiles its AVX-512 backend only under a nightly rustc \
-  (build.rs, cfg nightly); linux-app builds under the pinned 1.93.1 and no \
-  job here uses a nightly rustc"""
-
 [licenses]
 version = 2
 allow = [
@@ -94,11 +83,25 @@ deny = [
 skip = [
     # ADR-078 D-5: one copy of every vauchi crate (Core, the contract, the
     # shells) per binary. These third-party crates legitimately appear in
-    # two versions through the GTK and BlueZ trees; any vauchi-* duplicate
-    # still fails.
+    # two versions through Core's crypto generations and the GTK and BlueZ
+    # trees; any vauchi-* duplicate still fails.
+    "aead",
     "base64",
     "bitflags",
+    "block-buffer",
+    "chacha20",
+    "chacha20poly1305",
+    "cipher",
+    "cpufeatures",
+    "crypto-common",
     "darling",
+    "digest",
+    "hkdf",
+    "hmac",
+    "inout",
+    "poly1305",
+    "sha2",
+    "universal-hash",
     "darling_core",
     "darling_macro",
     "getrandom",

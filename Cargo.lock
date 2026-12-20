@@ -1458,7 +1458,7 @@ dependencies = [
  "gobject-sys",
  "libc",
  "system-deps",
- "windows-sys 0.52.0",
+ "windows-sys 0.59.0",
 ]
 
 [[package]]
@@ -3332,7 +3332,7 @@ dependencies = [
  "errno",
  "libc",
  "linux-raw-sys 0.4.15",
- "windows-sys 0.52.0",
+ "windows-sys 0.59.0",
 ]
 
 [[package]]
@@ -4300,7 +4300,7 @@ dependencies = [
 [[package]]
 name = "vauchi-cli-display"
 version = "0.5.0"
-source = "git+https://gitlab.com/vauchi/cli-display.git?rev=e2192cbefc5299747aaa792e4bdec2214684bb58#e2192cbefc5299747aaa792e4bdec2214684bb58"
+source = "git+https://gitlab.com/vauchi/cli-display.git?rev=eab73cfaf2ce0eaeefb565f53e48ec1f69abf6db#eab73cfaf2ce0eaeefb565f53e48ec1f69abf6db"
 dependencies = [
  "console",
  "vauchi-contract",
@@ -4369,7 +4369,7 @@ dependencies = [
 [[package]]
 name = "vauchi-gtk"
 version = "0.19.0"
-source = "git+https://gitlab.com/vauchi/gtk-display.git?rev=7e6d3f5611e954d56074c38bb1158c3a4a4a475b#7e6d3f5611e954d56074c38bb1158c3a4a4a475b"
+source = "git+https://gitlab.com/vauchi/gtk-display.git?rev=a6b22b24a5bd49382ec4b41371d62d8cd8885074#a6b22b24a5bd49382ec4b41371d62d8cd8885074"
 dependencies = [
  "glib-build-tools",
  "gtk4",
@@ -4408,7 +4408,7 @@ dependencies = [
 [[package]]
 name = "vauchi-linux-hw"
 version = "0.108.0"
-source = "git+https://gitlab.com/vauchi/linux-hw.git?rev=1c9e0bfa94baf2a0ca191055c0125782deae8ece#1c9e0bfa94baf2a0ca191055c0125782deae8ece"
+source = "git+https://gitlab.com/vauchi/linux-hw.git?rev=ce4be9b5ff08224daa9dbf97d7f1d9cd0e84db9e#ce4be9b5ff08224daa9dbf97d7f1d9cd0e84db9e"
 dependencies = [
  "alsa",
  "futures-util",
@@ -4443,7 +4443,7 @@ dependencies = [
 [[package]]
 name = "vauchi-tui-display"
 version = "0.9.0"
-source = "git+https://gitlab.com/vauchi/tui-display.git?rev=bcd282b35244668a78d4902e8e62ef68c76700f0#bcd282b35244668a78d4902e8e62ef68c76700f0"
+source = "git+https://gitlab.com/vauchi/tui-display.git?rev=8bff57aad3a6f536e4a990082c5b29af174a7b54#8bff57aad3a6f536e4a990082c5b29af174a7b54"
 dependencies = [
  "anyhow",
  "crossterm",
