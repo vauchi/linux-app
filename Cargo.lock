@@ -3480,9 +3480,9 @@ checksum = "8a7852d02fc848982e0c167ef163aaff9cd91dc640ba85e263cb1ce46fae51cd"
 
 [[package]]
 name = "serde"
-version = "1.0.229"
+version = "1.0.230"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4148590afebada386688f18773da617792bf2ef03ffc1e4cbd2b1d45b023e0ba"
+checksum = "8437a8b4601ee770ce0c773480d21c760ee62f8fd64acfa662c4ab70a984f7a9"
 dependencies = [
  "serde_core",
  "serde_derive",
@@ -3490,18 +3490,18 @@ dependencies = [
 
 [[package]]
 name = "serde_core"
-version = "1.0.229"
+version = "1.0.230"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "67dca2c9c51e58a4791a4b1ed58308b39c64224d349a935ab5039aa360942a48"
+checksum = "10d1b8f4d9b0d838d1d99669695e4f1624eee663c864b8082bf19e9ee97d9d28"
 dependencies = [
  "serde_derive",
 ]
 
 [[package]]
 name = "serde_derive"
-version = "1.0.229"
+version = "1.0.230"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e7a5d71263a5a7d47b41f6b3f06ba276f10cc18b0931f1799f710578e2309348"
+checksum = "b0ae7ca74a3d1f19b1f0505dd53c9be96d8f4b54175516764124da7422cfb85e"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -3510,9 +3510,9 @@ dependencies = [
 
 [[package]]
 name = "serde_json"
-version = "1.0.154"
+version = "1.0.157"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e7e9cc8b1b85264074fbcc02a88680c4096b1e47df8f739dceb03bf482f04bd6"
+checksum = "debc07d7854b58dfc9e9b75c1ed833dbc8fa7e5a1458fc0c7e33d217567eb9cc"
 dependencies = [
  "itoa",
  "memchr",
@@ -4300,21 +4300,10 @@ dependencies = [
 [[package]]
 name = "vauchi-cli-display"
 version = "0.5.0"
-source = "git+https://gitlab.com/vauchi/cli-display.git?tag=v0.1.10#94314d1be4cac7fd1579313d5cd8533e022bc303"
+source = "git+https://gitlab.com/vauchi/cli-display.git?rev=e2192cbefc5299747aaa792e4bdec2214684bb58#e2192cbefc5299747aaa792e4bdec2214684bb58"
 dependencies = [
  "console",
- "vauchi-contract 0.103.0",
-]
-
-[[package]]
-name = "vauchi-contract"
-version = "0.103.0"
-source = "git+https://gitlab.com/vauchi/contract.git?tag=v0.103.0#a59b922fe636acda6795fa97f3b777fcbbfd20a6"
-dependencies = [
- "serde",
- "serde_json",
- "thiserror",
- "zeroize",
+ "vauchi-contract",
 ]
 
 [[package]]
@@ -4368,7 +4357,7 @@ dependencies = [
  "ureq",
  "url",
  "uuid",
- "vauchi-contract 0.105.0",
+ "vauchi-contract",
  "vauchi-protocol",
  "webpki-roots",
  "winapi-util",
@@ -4379,8 +4368,8 @@ dependencies = [
 
 [[package]]
 name = "vauchi-gtk"
-version = "0.18.0"
-source = "git+https://gitlab.com/vauchi/gtk-display.git?tag=v0.18.0#c9a99849b4e33d6b86f6e169520c83362ba27aeb"
+version = "0.19.0"
+source = "git+https://gitlab.com/vauchi/gtk-display.git?rev=7e6d3f5611e954d56074c38bb1158c3a4a4a475b#7e6d3f5611e954d56074c38bb1158c3a4a4a475b"
 dependencies = [
  "glib-build-tools",
  "gtk4",
@@ -4388,7 +4377,7 @@ dependencies = [
  "pipewire",
  "qrcode",
  "serde_json",
- "vauchi-contract 0.103.0",
+ "vauchi-contract",
  "yeslogic-fontconfig-sys",
 ]
 
@@ -4409,7 +4398,7 @@ dependencies = [
  "tempfile",
  "vauchi-app",
  "vauchi-cli-display",
- "vauchi-contract 0.105.0",
+ "vauchi-contract",
  "vauchi-core",
  "vauchi-gtk",
  "vauchi-linux-hw",
@@ -4418,8 +4407,8 @@ dependencies = [
 
 [[package]]
 name = "vauchi-linux-hw"
-version = "0.107.0"
-source = "git+https://gitlab.com/vauchi/linux-hw.git?tag=v0.107.0#9699049d7cb1d71b630642177c95b71a4e8ed761"
+version = "0.108.0"
+source = "git+https://gitlab.com/vauchi/linux-hw.git?rev=1c9e0bfa94baf2a0ca191055c0125782deae8ece#1c9e0bfa94baf2a0ca191055c0125782deae8ece"
 dependencies = [
  "alsa",
  "futures-util",
@@ -4437,7 +4426,7 @@ dependencies = [
  "thiserror",
  "tokio",
  "uuid",
- "vauchi-contract 0.103.0",
+ "vauchi-contract",
  "zbus",
 ]
 
@@ -4453,8 +4442,8 @@ dependencies = [
 
 [[package]]
 name = "vauchi-tui-display"
-version = "0.8.0"
-source = "git+https://gitlab.com/vauchi/tui-display.git?tag=v0.8.0#aceccc3281932f500e2bf07af5f96cdaa69d6927"
+version = "0.9.0"
+source = "git+https://gitlab.com/vauchi/tui-display.git?rev=bcd282b35244668a78d4902e8e62ef68c76700f0#bcd282b35244668a78d4902e8e62ef68c76700f0"
 dependencies = [
  "anyhow",
  "crossterm",
@@ -4462,7 +4451,7 @@ dependencies = [
  "ratatui-widgets",
  "serde",
  "serde_json",
- "vauchi-contract 0.103.0",
+ "vauchi-contract",
 ]
 
 [[package]]
