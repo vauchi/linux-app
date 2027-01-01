@@ -60,10 +60,10 @@ required-features = ["capture-v4l2"]
 [dependencies]
 # Core, the hardware shell and the display shells all on contract v0.105.0
 # (ADR-078 decision 6); deny.toml refuses a second copy of any of them (D-5).
-vauchi-core = { git = "https://gitlab.com/vauchi/core.git", tag = "v0.114.0-dev.1", version = "=0.114.0", features = ["secure-storage-linux"] }
+vauchi-core = { git = "https://gitlab.com/vauchi/core.git", tag = "v0.114.1", version = "=0.114.1", features = ["secure-storage-linux"] }
 # `network`: Core compiles its relay sessions (device link among them) only
 # with network-http, which its default features leave out (private#1297).
-vauchi-app = { git = "https://gitlab.com/vauchi/core.git", tag = "v0.114.0-dev.1", version = "=0.114.0", features = ["network"] }
+vauchi-app = { git = "https://gitlab.com/vauchi/core.git", tag = "v0.114.1", version = "=0.114.1", features = ["network"] }
 vauchi-contract = { git = "https://gitlab.com/vauchi/contract.git", tag = "v0.105.1", version = "=0.105.1" }
 # gio's NetworkMonitor for the network-cost report; the same gtk4 the
 # display shell links (deny.toml refuses a second copy).
