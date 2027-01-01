@@ -1125,7 +1125,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "39cab71617ae0d63f51a36d69f866391735b51691dbda63cf6f96d042b63efeb"
 dependencies = [
  "libc",
- "windows-sys 0.52.0",
+ "windows-sys 0.59.0",
 ]
 
 [[package]]
@@ -1478,7 +1478,7 @@ dependencies = [
  "gobject-sys",
  "libc",
  "system-deps",
- "windows-sys 0.52.0",
+ "windows-sys 0.59.0",
 ]
 
 [[package]]
@@ -3384,7 +3384,7 @@ dependencies = [
  "errno",
  "libc",
  "linux-raw-sys 0.4.15",
- "windows-sys 0.52.0",
+ "windows-sys 0.59.0",
 ]
 
 [[package]]
@@ -3397,7 +3397,7 @@ dependencies = [
  "errno",
  "libc",
  "linux-raw-sys 0.12.1",
- "windows-sys 0.52.0",
+ "windows-sys 0.59.0",
 ]
 
 [[package]]
@@ -3908,7 +3908,7 @@ dependencies = [
  "getrandom 0.4.3",
  "once_cell",
  "rustix 1.1.6",
- "windows-sys 0.52.0",
+ "windows-sys 0.59.0",
 ]
 
 [[package]]
@@ -4320,7 +4320,7 @@ dependencies = [
 [[package]]
 name = "vauchi-app"
 version = "0.114.0"
-source = "git+https://gitlab.com/vauchi/core.git?tag=v0.114.0#9f4206807fc11b0a4bb3c4025a1bee732133342a"
+source = "git+https://gitlab.com/vauchi/core.git?tag=v0.114.0-dev.1#2230bb1b562a1938ca2020a1b5cfd384e8206fb0"
 dependencies = [
  "base64 0.22.1",
  "flate2",
@@ -4360,7 +4360,7 @@ dependencies = [
 [[package]]
 name = "vauchi-core"
 version = "0.114.0"
-source = "git+https://gitlab.com/vauchi/core.git?tag=v0.114.0#9f4206807fc11b0a4bb3c4025a1bee732133342a"
+source = "git+https://gitlab.com/vauchi/core.git?tag=v0.114.0-dev.1#2230bb1b562a1938ca2020a1b5cfd384e8206fb0"
 dependencies = [
  "argon2",
  "base64 0.22.1",
@@ -4474,7 +4474,7 @@ dependencies = [
 [[package]]
 name = "vauchi-protocol"
 version = "0.114.0"
-source = "git+https://gitlab.com/vauchi/core.git?tag=v0.114.0#9f4206807fc11b0a4bb3c4025a1bee732133342a"
+source = "git+https://gitlab.com/vauchi/core.git?tag=v0.114.0-dev.1#2230bb1b562a1938ca2020a1b5cfd384e8206fb0"
 dependencies = [
  "serde",
  "serde_json",
@@ -4612,7 +4612,7 @@ version = "0.1.11"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "c2a7b1c03c876122aa43f3020e6c3c3ee5c05081c9a00739faf7503aeba10d22"
 dependencies = [
- "windows-sys 0.48.0",
+ "windows-sys 0.59.0",
 ]
 
 [[package]]
