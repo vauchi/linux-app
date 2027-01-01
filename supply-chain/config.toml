@@ -352,6 +352,10 @@ version = "0.4.9"
 criteria = "safe-to-deploy"
 
 [[exemptions.curve25519-dalek]]
+version = "4.1.4"
+criteria = "safe-to-deploy"
+
+[[exemptions.curve25519-dalek]]
 version = "5.1.0"
 criteria = "safe-to-deploy"
 
@@ -493,6 +497,10 @@ criteria = "safe-to-deploy"
 
 [[exemptions.ff]]
 version = "0.14.0"
+criteria = "safe-to-deploy"
+
+[[exemptions.fiat-crypto]]
+version = "0.2.9"
 criteria = "safe-to-deploy"
 
 [[exemptions.fiat-crypto]]
@@ -710,6 +718,10 @@ criteria = "safe-to-deploy"
 
 [[exemptions.hmac]]
 version = "0.13.0"
+criteria = "safe-to-deploy"
+
+[[exemptions.hmac-sha512]]
+version = "1.1.15"
 criteria = "safe-to-deploy"
 
 [[exemptions.home]]
@@ -978,6 +990,10 @@ criteria = "safe-to-deploy"
 
 [[exemptions.mio]]
 version = "1.2.4"
+criteria = "safe-to-deploy"
+
+[[exemptions.ml-dsa]]
+version = "0.1.3"
 criteria = "safe-to-deploy"
 
 [[exemptions.ml-kem]]
@@ -1785,6 +1801,10 @@ criteria = "safe-to-deploy"
 version = "0.2.1"
 criteria = "safe-to-deploy"
 
+[[exemptions.windows-link]]
+version = "0.101.0"
+criteria = "safe-to-deploy"
+
 [[exemptions.windows-result]]
 version = "0.4.1"
 criteria = "safe-to-deploy"
@@ -1807,6 +1827,10 @@ criteria = "safe-to-deploy"
 
 [[exemptions.windows-sys]]
 version = "0.61.2"
+criteria = "safe-to-deploy"
+
+[[exemptions.windows-sys]]
+version = "0.101.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.windows-targets]]
@@ -1914,19 +1938,19 @@ version = "0.8.4"
 criteria = "safe-to-deploy"
 
 [[exemptions.zbus]]
-version = "6.0.0"
+version = "6.12.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.zbus_macros]]
-version = "6.2.1"
+version = "6.12.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.zbus_utils]]
-version = "6.1.0"
+version = "6.3.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.zcheapstr]]
-version = "1.2.0"
+version = "1.4.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.zenwebp]]
@@ -1978,8 +2002,12 @@ criteria = "safe-to-deploy"
 version = "1.0.23"
 criteria = "safe-to-deploy"
 
+[[exemptions.zocket]]
+version = "0.3.0"
+criteria = "safe-to-deploy"
+
 [[exemptions.zruntime]]
-version = "0.2.2"
+version = "0.3.1"
 criteria = "safe-to-deploy"
 
 [[exemptions.zune-core]]
